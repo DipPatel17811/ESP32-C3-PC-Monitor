@@ -1,0 +1,27 @@
+# PlatformIO
+.pio/
+__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual env
+venv/
+.env/
+
+# PyInstaller build artifacts
+*.spec
+build/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Release binaries (tracked via releases/)
+dist/*.bin
+dist/*.exe
